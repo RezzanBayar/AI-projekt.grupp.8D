@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="AI Kitchen helps you create recipes using ingredients you already have at home.">
+
+    <title>AI Kitchen | Smart Recipe Generator</title>
+
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header class="site-header">
+
+        <nav class="navigation" aria-label="Main navigation">
+
+            <a href="#" class="logo">
+                🍳 AI Kitchen
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#generator">Recipe Generator</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Website Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    YOUR SMART COOKING ASSISTANT
+                </p>
+
+                <h1>
+                    Turn Your Ingredients
+                    Into Delicious Meals
+                </h1>
+
+                <p class="hero-description">
+                    Don't know what to cook?
+                    Enter the ingredients you already have at home
+                    and let AI help you discover delicious recipes.
+                </p>
+
+                <a href="#generator" class="hero-button">
+                    Find a Recipe
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recipe Generator Section -->
+        <section id="generator" class="generator-section">
+
+            <div class="section-heading">
+
+                <h2>AI Recipe Generator</h2>
+
+                <p>
+                    Tell us what ingredients you have.
+                    Our AI assistant will help you find something to cook.
+                </p>
+
+            </div>
+
+
+            <!-- Ingredient Form -->
+            <div class="generator-card">
+
+                <form id="recipe-form">
+
+                    <label for="ingredients">
+                        What ingredients do you have?
+                    </label>
+
+                    <textarea
+                        id="ingredients"
+                        name="ingredients"
+                        rows="5"
+                        placeholder="Example: chicken, rice, eggs, tomatoes, onion..."
+                        required
+                        aria-describedby="ingredient-help">
+                    </textarea>
+
+                    <small id="ingredient-help">
+                        Separate your ingredients with commas.
+                    </small>
+
+
+                    <!-- Food Preferences -->
+                    <label for="food-preference">
+                        Choose your food preference:
+                    </label>
+
+                    <select
+                        id="food-preference"
+                        name="food-preference">
+
+                        <option value="any">
+                            No preference
+                        </option>
+
+                        <option value="healthy">
+                            Healthy food
+                        </option>
+
+                        <option value="vegetarian">
+                            Vegetarian
+                        </option>
+
+                        <option value="quick">
+                            Quick and easy
+                        </option>
+
+                    </select>
+
+
+                    <!-- Generate Button -->
+                    <button
+                        type="submit"
+                        id="generate-button">
+
+                        ✨ Generate My Recipe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recipe Result Section -->
+        <section
+            id="recipe-result"
+            class="result-section"
+            aria-live="polite"
+            aria-labelledby="result-heading">
+
+            <h2 id="result-heading">
+                Your Recipe
+            </h2>
+
+            <div id="recipe-content">
+
+                <p>
+                    Your AI-generated recipe will appear here.
+                    Enter your ingredients to get started!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+
+            <h2>About AI Kitchen</h2>
+
+            <p>
+                AI Kitchen is a project exploring how artificial
+                intelligence can make everyday cooking easier.
+            </p>
+
+            <p>
+                Our goal is to help people use ingredients they
+                already have, discover new meals and potentially
+                reduce food waste.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+
+        <p>
+            © 2027 AI Kitchen
+        </p>
+
+        <p>
+            Cool Stuff with AI | Topic 8: Recipe Generator
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
